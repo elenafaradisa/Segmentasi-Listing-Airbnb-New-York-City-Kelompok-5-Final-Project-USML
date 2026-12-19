@@ -99,5 +99,5 @@ FP_USML_NYC_Airbnb/
 ## Deklarasi penggunaan AI
 
 - **Alat AI:** ChatGPT dan Claude
-- **Tujuan penggunaan:** dipakai untuk debugging error pygad dan menjelaskan konsep, kode final ditulis dan dipahami anggota
-- **Verifikasi oleh tim:** menjalankan ulang seluruh notebook dari awal (Runtime → Run all) tanpa galat
+- **Tujuan penggunaan:** dipakai untuk menyusun rancangan isi infografis, debugging error code, menulis sel grafik di bagian 8.3, memeriksa kesesuaian notebook, README, dan infografis dengan rubrik
+- **Verifikasi oleh tim:** menjalankan ulang seluruh notebook dari awal (Runtime → Run all) tanpa galat, dan angka di infografis dicocokkan dengan output tabel 8.1, 8.2, dan 8.4.
