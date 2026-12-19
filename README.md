@@ -63,7 +63,7 @@ Letakkan `AB_NYC_2019.csv` di folder yang sama dengan notebook. Semua proses aca
 
 **Dari GitHub**
 
-Repositori: https://github.com/elenafaradisa/FP_USML_NYC_Airbnb
+Repositori: [https://github.com/elenafaradisa/FP_USML_NYC_Airbnb](https://github.com/elenafaradisa/Segmentasi-Listing-Airbnb-New-York-City-Kelompok-5-Final-Project-USML)
 
 *Cara A: buka langsung di Colab tanpa instal apa pun*
 
