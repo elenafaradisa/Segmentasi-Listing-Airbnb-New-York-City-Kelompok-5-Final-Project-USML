@@ -37,6 +37,10 @@ Mengelompokkan listing Airbnb di New York City berdasarkan karakteristik penawar
 - File data **tidak disertakan** di repositori atau zip ini. Unduh sendiri dari tautan di atas (perlu login Kaggle).
 - Kolom `host_name` berisi nama orang sehingga tidak dianalisis dan tidak dipublikasikan. File hasil notebook hanya memuat `id` listing, variabel penawaran, dan label cluster.
 
+## Tautan
+
+- Notebook: [[tempel](https://colab.research.google.com/drive/11mgV8yNAHyq-36bNgXJY5ZBwaY00l7Va?usp=sharing)
+- Infografis: [Infografis_USML_NYC_Airbnb.pd](https://canva.link/jfpz7cqtprca8td)
 
 ## Cara menjalankan analisis
 
