@@ -27,7 +27,7 @@ Mengelompokkan listing Airbnb di New York City berdasarkan karakteristik penawar
 | Nama | NRP | Kontribusi |
 |---|---|---|
 | Shafira Fajriyatul Hasanah | 5052241011  | **Notebook bagian tengah (5–6)**, pemodelan: Gower–PAM (matriks jarak Gower, pemilihan k, model terpilih) dan K-Prototypes (persiapan data dan nilai gamma, pemilihan k dan gamma, model terpilih) |
-| Elena Miska Faradisa | 5052241022 | **Notebook bagian akhir (7–9)**, evaluasi sampai interpretasi: evaluasi dan perbandingan model (silhouette di dua ruang jarak, ARI antarmetode, stabilitas, kontribusi fitur, sensitivitas gamma dan k, k = 5, penetapan label ke seluruh data), lalu interpretasi hasil (ringkasan bukti, profil akhir dan pilihan solusi, grafik infografis 8.3, angka pendukung 8.4, keterbatasan, dan kesimpulan), dan penyusunan isi Infografis |
+| Elena Miska Faradisa | 5052241022 | **Notebook bagian akhir (7–9)**, Mengerjakan analisis stabilitas, perbandingan dan sensitivitas Gower–PAM vs K-Prototypes, penetapan seluruh data ke cluster, rekomendasi model akhir beserta visualisasinya, serta kesimpulan (bagian 7.6 sampai 9), dan penyusunan isi Infografis |
 | Najwa Aulia | 5052241035 | **Notebook bagian awal (0–4):** setup, load data, preprocessing (tipe data, missing value, duplikasi, nilai tidak valid, konsistensi kategori, pembersihan), EDA, persiapan data untuk clustering (transformasi log, definisi fitur, sampel terstratifikasi, standardisasi) dan penyusunan desain Infografis  |
 ## Sumber data dan cara mengakses
 
