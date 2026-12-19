@@ -22,13 +22,13 @@ Mengelompokkan listing Airbnb di New York City berdasarkan karakteristik penawar
 - K-Prototypes k = 5 dipilih karena keempat fitur ikut membedakan segmen (eta² minimum menginap 0,665 vs 0,080 pada Gower–PAM k = 4), mengumpulkan 95,6% listing ≥30 malam dalam satu segmen, dan stabil (ARI rata-rata 0,980).
 - Silhouette tidak dijadikan penentu karena setiap metode unggul di ruang jaraknya sendiri.
 
-## Anggota Kelompok
+## Anggota Kelompok dan Kontribusi
 
-| Nama | NRP |
-|---|---|
-| Shafira Fajriyatul Hasanah | 5052241011  |
-| Elena Miska Faradisa | 5052241022 |
-| Najwa Aulia | 5052241035 |
+| Nama | NRP | Kontribusi
+|---|---| 
+| Shafira Fajriyatul Hasanah | 5052241011  | **Notebook bagian tengah (5–7):** Gower–PAM (matriks jarak Gower, pemilihan k), K-Prototypes (pemilihan k dan gamma), serta perbandingan model (silhouette di dua ruang jarak, profil cluster, ARI antarmetode, stabilitas, kontribusi fitur, sensitivitas, k = 5, dan penetapan label ke seluruh data). |
+| Elena Miska Faradisa | 5052241022 | **Notebook bagian akhir (8–9):** ringkasan bukti, profil akhir dan pilihan solusi, grafik untuk infografis (8.3), angka pendukung (8.4), keterbatasan, hal yang perlu diperiksa, kesimpulan, dan penyusunan isi Infografis |
+| Najwa Aulia | 5052241035 | **Notebook bagian awal (0–4):** setup, load data, preprocessing (tipe data, missing value, duplikasi, nilai tidak valid, konsistensi kategori, pembersihan), EDA, persiapan data untuk clustering (transformasi log, definisi fitur, sampel terstratifikasi, standardisasi) dan penyusunan desain Infografis  |
 ## Sumber data dan cara mengakses
 
 - **Dataset:** New York City Airbnb Open Data 2019, disusun oleh dgomonov di Kaggle dan bersumber dari [Inside Airbnb](http://insideairbnb.com/).
