@@ -19,15 +19,15 @@ Mengelompokkan listing Airbnb di New York City berdasarkan karakteristik penawar
 **Ringkasan hasil**
 
 - Lima segmen: kamar privat ketersediaan rendah (30,6%), kamar privat ketersediaan tinggi (13,6%), sewa jangka panjang ≥30 malam (11,1%), rumah utuh ketersediaan rendah (31,7%), dan rumah utuh ketersediaan tinggi (13,1%).
-- K-Prototypes k = 5 dipilih karena keempat fitur ikut membedakan segmen (eta² minimum menginap 0,665 vs 0,080 pada Gower–PAM k = 4), mengumpulkan 95,6% listing ≥30 malam dalam satu segmen, dan stabil (ARI rata-rata 0,980).
+- - K-Prototypes k = 5 dipilih karena keempat fitur ikut membedakan segmen (eta² minimum menginap 0,665 vs 0,080 pada Gower–PAM k = 4), mengumpulkan 96,2% listing ≥30 malam dalam satu segmen (95,6% pada sampel 5.000), dan stabil (ARI rata-rata 0,980).
 - Silhouette tidak dijadikan penentu karena setiap metode unggul di ruang jaraknya sendiri.
 
 ## Anggota Kelompok dan Kontribusi
 
 | Nama | NRP | Kontribusi |
 |---|---|---|
-| Shafira Fajriyatul Hasanah | 5052241011  | **Notebook bagian tengah (5–7):** Gower–PAM (matriks jarak Gower, pemilihan k), K-Prototypes (pemilihan k dan gamma), serta perbandingan model (silhouette di dua ruang jarak, profil cluster, ARI antarmetode, stabilitas, kontribusi fitur, sensitivitas, k = 5, dan penetapan label ke seluruh data). |
-| Elena Miska Faradisa | 5052241022 | **Notebook bagian akhir (8–9):** ringkasan bukti, profil akhir dan pilihan solusi, grafik untuk infografis (8.3), angka pendukung (8.4), keterbatasan, hal yang perlu diperiksa, kesimpulan, dan penyusunan isi Infografis |
+| Shafira Fajriyatul Hasanah | 5052241011  | **Notebook bagian tengah (5–6)**, pemodelan: Gower–PAM (matriks jarak Gower, pemilihan k, model terpilih) dan K-Prototypes (persiapan data dan nilai gamma, pemilihan k dan gamma, model terpilih) |
+| Elena Miska Faradisa | 5052241022 | **Notebook bagian akhir (7–9)**, evaluasi sampai interpretasi: evaluasi dan perbandingan model (silhouette di dua ruang jarak, ARI antarmetode, stabilitas, kontribusi fitur, sensitivitas gamma dan k, k = 5, penetapan label ke seluruh data), lalu interpretasi hasil (ringkasan bukti, profil akhir dan pilihan solusi, grafik infografis 8.3, angka pendukung 8.4, keterbatasan, dan kesimpulan), dan penyusunan isi Infografis |
 | Najwa Aulia | 5052241035 | **Notebook bagian awal (0–4):** setup, load data, preprocessing (tipe data, missing value, duplikasi, nilai tidak valid, konsistensi kategori, pembersihan), EDA, persiapan data untuk clustering (transformasi log, definisi fitur, sampel terstratifikasi, standardisasi) dan penyusunan desain Infografis  |
 ## Sumber data dan cara mengakses
 
@@ -39,8 +39,9 @@ Mengelompokkan listing Airbnb di New York City berdasarkan karakteristik penawar
 
 ## Tautan
 
-- Notebook: [[tempel](https://colab.research.google.com/drive/11mgV8yNAHyq-36bNgXJY5ZBwaY00l7Va?usp=sharing)
-- Infografis: [Infografis_USML_NYC_Airbnb.pd](https://canva.link/jfpz7cqtprca8td)
+- Notebook: [Buka di Google Colab](https://colab.research.google.com/drive/11mgV8yNAHyq-36bNgXJY5ZBwaY00l7Va?usp=sharing)
+- Infografis: [Infografis_USML_NYC_Airbnb.pdf](https://canva.link/jfpz7cqtprca8td) (berkas PDF juga ada di folder pengumpulan)
+
 
 ## Cara menjalankan analisis
 
@@ -60,6 +61,35 @@ jupyter notebook USML_Airbnb_Clustering.ipynb
 
 Letakkan `AB_NYC_2019.csv` di folder yang sama dengan notebook. Semua proses acak memakai `SEED = 42` sehingga hasilnya dapat diulang. Notebook sudah diuji dijalankan dari awal sampai akhir tanpa galat.
 
+**Dari GitHub**
+
+Repositori: https://github.com/elenafaradisa/FP_USML_NYC_Airbnb
+
+*Cara A: buka langsung di Colab tanpa instal apa pun*
+
+1. Buka `USML_Airbnb_Clustering.ipynb` di halaman repositori GitHub.
+2. Ganti `github.com` pada alamat browser menjadi `colab.research.google.com/github`, lalu tekan Enter. Contoh: `https://colab.research.google.com/github/USERNAME/FP_USML_NYC_Airbnb/blob/main/USML_Airbnb_Clustering.ipynb`.
+3. Unduh `AB_NYC_2019.csv` dari Kaggle, unggah ke panel **Files** di Colab, lalu pilih **Runtime → Run all**.
+
+*Cara B: clone dan jalankan di komputer sendiri*
+
+```bash
+git clone https://github.com/USERNAME/FP_USML_NYC_Airbnb.git
+cd FP_USML_NYC_Airbnb
+python -m venv venv
+source venv/bin/activate        # Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+Unduh `AB_NYC_2019.csv` dari Kaggle dan letakkan di folder `FP_USML_NYC_Airbnb` (sejajar dengan notebook), lalu jalankan:
+
+```bash
+jupyter notebook USML_Airbnb_Clustering.ipynb
+```
+
+Di Jupyter pilih **Kernel → Restart & Run All**, atau buka di VS Code dengan ekstensi Jupyter lalu pilih **Run All**. Membutuhkan Python 3.10 atau lebih baru.
+
+Dataset tidak diunggah ke repositori karena mengikuti lisensi Kaggle dan memuat kolom `host_name`. Semua proses acak memakai `SEED = 42` sehingga hasilnya dapat diulang.
 ## Alur notebook
 
 | Bagian | Isi |
@@ -72,12 +102,12 @@ Letakkan `AB_NYC_2019.csv` di folder yang sama dengan notebook. Semua proses aca
 | 5. Gower–PAM | Matriks jarak Gower, pemilihan k |
 | 6. K-Prototypes | Pemilihan k dan gamma |
 | 7. Perbandingan | Silhouette di dua ruang jarak, profil cluster, ARI antarmetode, stabilitas, kontribusi fitur, sensitivitas, k = 5, penetapan ke seluruh data |
-| 8.1–8.2 | Ringkasan bukti, profil akhir, dan pilihan solusi |
-| 8.3 | Grafik presentasi (label S1–S5 = cluster C0–C4) |
-| 8.4 | Angka pendukung infografis |
-| 8.5 | Grafik G1–G9 yang dipakai di infografis PDF |
-| 8.6–8.7 | Keterbatasan dan hal yang perlu diperiksa sebelum hasil digunakan |
-| 9. Kesimpulan | Jawaban pertanyaan analisis dan rekomendasi |
+| 8.1–8.2	| Ringkasan bukti, profil akhir, dan pilihan solusi |
+| 8.3	| Grafik yang dipakai di infografis PDF (label S1–S5 = cluster C0–C4) |
+| 8.4	| Angka pendukung infografis (temuan wilayah, ulasan, host, dan stabilitas) |
+| 8.5	| Grafik ringkasan tambahan G1–G9 (versi ringkas seluruh bukti) |
+| 8.6–8.7	| Keterbatasan dan hal yang perlu diperiksa sebelum hasil digunakan |
+| 9 | Kesimpulan	Jawaban pertanyaan analisis dan rekomendasi |
 
 ## File keluaran notebook
 
@@ -103,5 +133,7 @@ FP_USML_NYC_Airbnb/
 ## Deklarasi penggunaan AI
 
 - **Alat AI:** ChatGPT dan Claude
-- **Tujuan penggunaan:** dipakai untuk menyusun rancangan isi infografis, debugging error code, menulis sel grafik di bagian 8.3, memeriksa kesesuaian notebook, README, dan infografis dengan rubrik
+- **Tujuan penggunaan:**
+- - **Claude:** menyusun rancangan isi infografis, menulis sel grafik bagian 8.3, dan memeriksa kesesuaian notebook, README, dan infografis dengan rubrik.
+  - **ChatGPT:** [tulis bagian yang dibantu, mis. debugging error pada bagian X].
 - **Verifikasi oleh tim:** menjalankan ulang seluruh notebook dari awal (Runtime → Run all) tanpa galat, dan angka di infografis dicocokkan dengan output tabel 8.1, 8.2, dan 8.4.
