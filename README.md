@@ -135,8 +135,8 @@ FP_USML_NYC_Airbnb/
 ## Deklarasi penggunaan AI
 
 - **Alat AI:** ChatGPT dan Claude
-- - **Tujuan:** membantu menyusun kode, mencari penyebab error, merapikan struktur notebook, merancang isi infografis, dan menyusun dokumentasi.
+- **Tujuan:** membantu menyusun kode, mencari penyebab error, merapikan struktur notebook, merancang isi infografis, dan menyusun dokumentasi.
 - **Bagian yang diabntu:**
-- - **Claude:** menyusun rancangan isi infografis, menulis sel grafik bagian 8.3, dan memeriksa kesesuaian notebook, dan infografis dengan rubrik.
+  - **Claude:** menyusun rancangan isi infografis, menulis sel grafik bagian 8.3, dan memeriksa kesesuaian notebook, dan infografis dengan rubrik.
   - **ChatGPT:** membantu memahami alur kode preprocessing dan clustering, menjelaskan metode Gower-PAM dan K-Prototypes, serta menginterpretasikan hasil evaluasi dan segmentasi.
 - **Verifikasi oleh tim:** menjalankan ulang seluruh notebook dari awal (Runtime → Run all) tanpa galat, dan angka di infografis dicocokkan dengan output tabel 8.1, 8.2, dan 8.4.
