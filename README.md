@@ -69,7 +69,7 @@ Repositori: [Segmentasi-Listing-Airbnb-New-York-City-Kelompok-5-Final-Project-US
 *Cara A: buka langsung di Colab tanpa instal apa pun*
 
 1. Buka `USML_Airbnb_Clustering.ipynb` di halaman repositori GitHub.
-2. Ganti `github.com` pada alamat browser menjadi `colab.research.google.com/github`, lalu tekan Enter. Contoh: `[https://colab.research.google.com/github/USERNAME/FP_USML_NYC_Airbnb/blob/main/USML_Airbnb_Clustering.ipynb](https://colab.research.google.com/github/elenafaradisa/Segmentasi-Listing-Airbnb-New-York-City-Kelompok-5-Final-Project-USML/blob/main/USML_Airbnb_Clustering.ipynb)`.
+2. Ganti `github.com` pada alamat browser menjadi `colab.research.google.com/github`, lalu tekan Enter. Contoh: [buka notebook di Colab](https://colab.research.google.com/github/elenafaradisa/Segmentasi-Listing-Airbnb-New-York-City-Kelompok-5-Final-Project-USML/blob/main/USML_Airbnb_Clustering.ipynb).
 3. Unduh `AB_NYC_2019.csv` dari Kaggle, unggah ke panel **Files** di Colab, lalu pilih **Runtime → Run all**.
 
 *Cara B: clone dan jalankan di komputer sendiri*
@@ -82,8 +82,7 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Unduh `AB_NYC_2019.csv` dari Kaggle dan letakkan di folder `FP_USML_NYC_Airbnb` (sejajar dengan notebook), lalu jalankan:
-
+Unduh `AB_NYC_2019.csv` dari Kaggle dan letakkan di folder hasil clone (sejajar dengan notebook), lalu jalankan:
 ```bash
 jupyter notebook USML_Airbnb_Clustering.ipynb
 ```
@@ -137,6 +136,6 @@ FP_USML_NYC_Airbnb/
 - **Alat AI:** ChatGPT dan Claude
 - **Tujuan:** membantu menyusun kode, mencari penyebab error, merapikan struktur notebook, merancang isi infografis, dan menyusun dokumentasi.
 - **Bagian yang diabntu:**
-  - **Claude:** menyusun rancangan isi infografis, menulis sel grafik bagian 8.3, dan memeriksa kesesuaian notebook, dan infografis dengan rubrik.
+  - **Claude:** menyusun rancangan isi infografis, menulis sel grafik bagian 8.3, debugging error di bagian 4.1, dan memeriksa kesesuaian notebook, README, dan infografis dengan rubrik.
   - **ChatGPT:** membantu memahami alur kode preprocessing dan clustering, menjelaskan metode Gower-PAM dan K-Prototypes, serta menginterpretasikan hasil evaluasi dan segmentasi.
 - **Verifikasi oleh tim:** menjalankan ulang seluruh notebook dari awal (Runtime → Run all) tanpa galat, dan angka di infografis dicocokkan dengan output tabel 8.1, 8.2, dan 8.4.
